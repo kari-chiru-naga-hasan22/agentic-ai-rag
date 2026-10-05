@@ -1,34 +1,39 @@
-# 🚀 Agentic AI & RAG: 3-Day Hands-on Masterclass
+# 🚀 Agentic AI & RAG: Hands-on Engineering Series
 
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
 [![Sentence-Transformers](https://img.shields.io/badge/Embeddings-Sentence--Transformers-orange.svg)](https://www.sbert.net/)
 [![ChromaDB](https://img.shields.io/badge/Vector%20DB-ChromaDB-purple.svg)](https://www.trychroma.com/)
 [![Google Gemini](https://img.shields.io/badge/LLM-Google%20Gemini%20API-4285F4.svg)](https://ai.google.dev/)
 [![PyPDF](https://img.shields.io/badge/Document%20Parsing-PyPDF-green.svg)](https://pypdf.readthedocs.io/)
+[![Status](https://img.shields.io/badge/Status-Actively%20Developing-brightgreen.svg)]()
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-A structured, progressive engineering roadmap taking you from foundational **Vector Math & Text Embeddings** to high-performance **Vector Databases**, culminating in an end-to-end **Document Retrieval-Augmented Generation (RAG) System** powered by Google Gemini.
+A structured, progressive daily engineering repository tracking the journey from foundational **Vector Math & Text Embeddings** to high-performance **Vector Databases**, **Production RAG Architectures**, and autonomous **Agentic AI Systems**.
+
+Each day introduces a new practical milestone with runnable code, real datasets, comprehensive documentation, and architectural insights.
 
 ---
 
-## 🗺️ Curriculum Roadmap
+## 🗺️ Progressive Curriculum Roadmap
 
 ```mermaid
 flowchart LR
-    subgraph Day1["Day 1: Foundations"]
-        D1["Text Embeddings & Cosine Similarity\n(SentenceTransformers + NumPy)"]
+    subgraph Phase1["Foundational Retrieval"]
+        D1["Day 1: Embeddings & Vector Math\n(SentenceTransformers + NumPy)"]
+        D2["Day 2: Scalable Vector Storage\n(ChromaDB Collections & ANN)"]
     end
     
-    subgraph Day2["Day 2: Vector Storage"]
-        D2["Vector Database & ANN Search\n(ChromaDB In-Memory Collections)"]
+    subgraph Phase2["Document RAG & LLMs"]
+        D3["Day 3: End-to-End Document RAG\n(PDFs + Chunking + Gemini LLM)"]
+    end
+
+    subgraph Phase3["Advanced & Agentic AI (Ongoing)"]
+        D4["Day 4+: Advanced Agentic Systems\n(Tool Calling, ReAct, Reranking, Multi-Agent)"]
     end
     
-    subgraph Day3["Day 3: Full-Stack RAG"]
-        D3["End-to-End Document RAG\n(PDFs + Chunking + ChromaDB + Gemini LLM)"]
-    end
-    
-    Day1 -->|Scale from Vectors to DB| Day2
-    Day2 -->|Integrate LLM & Documents| Day3
+    D1 --> D2
+    D2 --> D3
+    D3 --> D4
 ```
 
 | Day | Project & Focus | Core Technologies | Status | Documentation |
@@ -36,6 +41,7 @@ flowchart LR
 | **Day 1** | **Embeddings & Semantic Search**<br>Vectorize sentences and compute mathematical cosine similarity from scratch. | `sentence-transformers`, `numpy`, `torch` | ✅ Completed | [Day 1 README](./day1/README.md) |
 | **Day 2** | **Vector Databases & ChromaDB**<br>Create vector collections, index documents with IDs, and perform nearest-neighbor queries. | `chromadb`, `onnxruntime` | ✅ Completed | [Day 2 README](./day2/README.md) |
 | **Day 3** | **End-to-End Document RAG Pipeline**<br>Parse multi-page PDFs, sliding-window chunking, ChromaDB retrieval, and Gemini LLM synthesis. | `chromadb`, `pypdf`, `google-generativeai` | ✅ Completed | [Day 3 README](./day3/README.md) |
+| **Day 4+** | **Agentic RAG & Advanced Architectures**<br>Agentic routing, tool use, re-ranking, query expansion, and multi-agent workflows. | *In Progress* | 🚧 Expanding | *Coming Soon* |
 
 ---
 
@@ -64,7 +70,7 @@ agentic-ai-rag/
 │
 ├── .env.example                        # Root API key template
 ├── .gitignore                          # Global gitignore (venv, .env, pycache)
-├── requirements.txt                    # Unified dependencies for all days
+├── requirements.txt                    # Unified dependencies for all projects
 └── README.md                           # Master repository documentation
 ```
 
@@ -98,7 +104,7 @@ pip install -r requirements.txt
 ```
 
 ### 4. Configure Environment Variables
-Copy the template and add your Google Gemini API Key (needed for Day 3):
+Copy the template and add your API Keys (e.g., Google Gemini for Day 3):
 
 ```powershell
 # Windows
@@ -145,7 +151,7 @@ python day3/day3.py
 
 ---
 
-## 📊 Summary of Concepts Learned
+## 📊 Summary of Concepts Mastered So Far
 
 ```
 ┌────────────────────────────────────────────────────────────────────────┐
@@ -166,6 +172,11 @@ python day3/day3.py
 │   • Provenance Metadata Tracking ({source: chunk_i})                   │
 │   • Anti-Hallucination Grounded Prompt Engineering                     │
 │   • LLM Generation & Token Observability (Google Gemini)               │
+│                                                                        │
+│ Level 4+: Agentic AI & Autonomous Systems (Upcoming)                  │
+│   • Dynamic Tool Calling & Query Routing                               │
+│   • Multi-Agent Collaboration & Self-Reflection                        │
+│   • Context Re-Ranking & Advanced Evaluation (RAGAS)                  │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 

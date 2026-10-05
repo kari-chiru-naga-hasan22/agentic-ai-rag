@@ -327,10 +327,11 @@ model = genai.GenerativeModel("gemini-1.5-flash")
 | `google.api_core.exceptions.InvalidArgument` | Invalid API key or model identifier | Verify your API key at [Google AI Studio](https://aistudio.google.com/) and verify model name |
 | ChromaDB warning about telemetry | Standard anonymous telemetry warning | Harmless; silence by adding `export ANONYMIZED_TELEMETRY=False` |
 
----
-
-## 🏆 Summary of the 3-Day Journey
-You have progressed from:
+## 🏆 Milestones Achieved So Far
+You have progressed through:
 1. **Day 1**: Low-level vector math and cosine similarity calculations.
 2. **Day 2**: Scalable vector storage, indexing, and querying using ChromaDB.
 3. **Day 3**: A production-ready Document RAG application uniting PDF extraction, sliding-window chunking, vector retrieval, and generative AI synthesis.
+
+Stay tuned for upcoming milestones as we expand into Agentic AI, Tool Use, and Autonomous Workflows!
+
